@@ -2,7 +2,9 @@
 
 Effective date: October 15, 2026
 
-DriveReel is an iPhone app that plays and organizes the videos, photos, music and documents on a drive you connect, such as a USB-C drive, SSD or SD card. It's made by Zack Gabbard ("we", "us").
+Last updated December 14, 2026.
+
+DriveReel is an iPhone app that plays and organizes the videos, photos, music and documents on a drive you connect, such as a USB-C drive, SSD or SD card. It's made by CyberHub Software, LLC ("we", "us").
 
 **The short version.** DriveReel collects no data. It has no accounts, no sign-in, no analytics, no ads, no tracking and no third-party code. Nothing you do in DriveReel is sent to us, and we don't run any servers for it.
 
@@ -47,6 +49,6 @@ None of this is sent to us or anyone else.
 
 **Changes to this policy.** If DriveReel ever starts handling information differently, we'll update this page and the date at the top before the change reaches the app.
 
-**Contact.** Zack Gabbard, support@cyberhubsoftware.com
+**Contact.** CyberHub Software, LLC, support@cyberhubsoftware.com
 
 

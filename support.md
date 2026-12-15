@@ -65,4 +65,4 @@ Settings → the drive → **Forget This Drive** removes that drive's library, i
 ## Privacy
 DriveReel collects no data. Everything stays on your iPhone. Read the privacy policy: https://cyberhub28-dotcom.github.io/drivereel-site/privacy
 
-© 2026 Zack Gabbard
+© 2026 CyberHub Software, LLC
